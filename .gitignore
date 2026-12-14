@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+*.mp4
+*.mp3
+*.flac
+*.wav
+*.m4a
+*.zip
+node_modules/
